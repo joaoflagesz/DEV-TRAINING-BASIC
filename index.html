@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>🎮 Sistema de Treinamento – Game Dev</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>🧠 SISTEMA DE TREINAMENTO – GAME DEV</h1>
+    <p id="today"></p>
+    <p id="dateRange"></p>
+</header>
+
+<main>
+    <div class="controls">
+        <button onclick="prevWeek()" id="prevBtn">⬅ Módulo anterior</button>
+        <strong id="weekTitle"></strong>
+        <button onclick="nextWeek()" id="nextBtn">Próximo módulo ➡</button>
+    </div>
+
+    <div class="box">
+        <div class="suggestion" id="suggestion"></div>
+        <div class="progress-container">
+            <div class="progress-bar" id="progressBar"></div>
+        </div>
+    </div>
+
+    <div class="box timer">
+        <h2>⏱️ MODO FOCO · 30 MIN</h2>
+        <h3 id="timerDisplay">30:00</h3>
+        <button onclick="startTimer()">Iniciar</button>
+        <button onclick="resetTimer()">Resetar</button>
+    </div>
+
+    <div class="box">
+        <p id="course"></p>
+        <ul id="taskList"></ul>
+    </div>
+
+    <div class="box">
+        <h2>🎯 MISSÃO DA SEMANA</h2>
+        <p id="challenge"></p>
+    </div>
+
+    <div class="box">
+        <h2>🏆 CONQUISTAS</h2>
+        <div id="achievements"></div>
+    </div>
+
+    <div class="box">
+        <h2>📊 HISTÓRICO DE MÓDULOS</h2>
+        <ul id="history"></ul>
+    </div>
+
+    <div class="box">
+        <h2>☁️ BACKUP DO PROGRESSO</h2>
+        <button onclick="exportProgress()">Exportar</button>
+        <input type="file" onchange="importProgress(event)">
+    </div>
+</main>
+
+<audio id="completeSound" src="https://assets.mixkit.co/sfx/preview/mixkit-achievement-bell-600.mp3" preload="auto"></audio>
+
+<script src="script.js"></script>
+</body>
+</html>
